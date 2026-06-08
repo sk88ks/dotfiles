@@ -1,0 +1,5 @@
+# Machine-specific settings go here.
+# Copy this file to local.zsh and keep local.zsh untracked.
+
+# export JAVA_HOME=$(/usr/libexec/java_home -v 21)
+# path=("$HOME/private/bin" $path)

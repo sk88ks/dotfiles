@@ -1,0 +1,16 @@
+# Theme
+theme = tokyo-night,dark:tokyo-night-storm,light:tokyo-night-day
+
+# Transparency
+background-opacity = 0.90
+#background-blur-radius = 18
+
+# Split UX
+unfocused-split-opacity = 0.70
+
+# 少し余白
+window-padding-x = 8
+window-padding-y = 6
+
+# macOSらしい見た目
+macos-titlebar-style = transparent
